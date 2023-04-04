@@ -2,7 +2,7 @@
 
 ![media-nav-dfd](https://user-images.githubusercontent.com/50853828/229929213-6ee06e9a-a786-41cc-93a6-4a3568163106.png)
 
-## Specifications:
+## Specification:
 ### Gateway: 
 Handles requests received from the front-end and performs routing tasks. Request body is expected to contain a JSON file that indicates how the internal services are going to be used, this is decided by the gateway.
 ### Scraping service: 
