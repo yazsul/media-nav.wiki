@@ -4,6 +4,6 @@
 ### URL --> Article URL. 
 ### Publication --> Article's publication name.
 ### Author --> Article's author. 
-### Date --> Article's data.
+### Date --> Article's date.
 
 
