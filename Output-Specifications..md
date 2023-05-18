@@ -1,7 +1,9 @@
 # Depending on the output:
 
 ## Political Bias:
-If a user inquires about the political leaning of a particular article, our model generates three percentages - representing the left, center, and right - and returns them along with their respective labels. While the image below provides a general idea of what to expect, we anticipate using more visually appealing representations from the front-end:
+If a user inquires about the political leaning of a particular article, our model generates three percentages - representing the left, center, and right - and returns them along with their respective labels. While the image below provides a general idea of what to expect, we anticipate using more visually appealing representations from the front-end and should be presented as percentages instead of a decimal number rounded to 1 decimal place:
+
+
 
 <img width="443" alt="image" src="https://github.com/yazsul/media-nav/assets/54850120/45fa395f-5077-4d7d-bc57-d69c51407c42">
 
