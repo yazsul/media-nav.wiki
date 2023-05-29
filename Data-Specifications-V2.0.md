@@ -1,5 +1,3 @@
-# **The data specification needed for the data analysis services:**
-
 ## API Specification
 
 ### POST endpoints:
