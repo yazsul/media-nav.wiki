@@ -51,3 +51,14 @@
         "b64Img": "<png_base64_representation>"
     }
     ```
+
+## Environment install:
+
+* Install [miniconda](https://docs.conda.io/en/latest/miniconda.html)/[anaconda](https://www.anaconda.com/download/)
+* To make the whole process faster, install [libmamba](https://www.anaconda.com/blog/a-faster-conda-for-a-growing-community).
+* Clone the repo
+* Open up an anaconda prompt, and navigate to the root directory of the cloned repository.
+* Download the dependencies with `conda env create -f .\data_analysis\environment.yml`. It is going to take some time..
+* Activate the environment with `conda activate medianav`
+* Serve the models with `serve_data_analysis.bat`. The serving is done via [Uvicorn](https://www.uvicorn.org/settings/)
+* The models are ready to respond to your requests, on `localhost:8000/<endpoint>` by default.
