@@ -1,6 +1,6 @@
 Basic URL: `"/call-scraping-service"`
 
-Response Body (gatewayRequest): 
+Request Body (gatewayRequest): 
 
 `{
   "requestForScrappingService" : string // url
