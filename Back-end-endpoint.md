@@ -4,6 +4,5 @@ Response Body (gatewayRequest):
 
 `{
   "requestForScrappingService" : string // url
-
   "requestForDataAnalysisService" : string
 }`
